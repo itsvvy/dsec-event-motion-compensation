@@ -11,3 +11,8 @@ data/
 !outputs/homography/*.png
 __pycache__/
 .ipynb_checkpoints/
+
+# Keep the checked-in Sensor Studio transfer recording and diagnostic figures.
+!experiments/sensor_studio_50ms_gmc/data/
+!experiments/sensor_studio_50ms_gmc/data/**
+!experiments/sensor_studio_50ms_gmc/results/**/*.png

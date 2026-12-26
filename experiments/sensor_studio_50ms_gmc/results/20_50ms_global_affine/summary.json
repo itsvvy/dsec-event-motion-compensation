@@ -1,0 +1,30 @@
+{
+  "dat": "/home/astri/gmc_2026-12-27_01-15-14/data/master_cd.dat",
+  "dat_sha256": "5c20427d99efc722540a1d1d2ebadf40da6a173900010dbb66ec1d495b8b4be9",
+  "hot_mask": "/home/astri/sensor_studio_v3_trailtest/hot_pixel_masks/master_2629600159_dark_mask.npz",
+  "hot_mask_sha256": "905dad47e81fede046010513117b3501288f8e5e65f79c497fd81572b6813bcf",
+  "hot_mask_pixels": 1087,
+  "width": 320,
+  "height": 320,
+  "window_us": 50000,
+  "preview_filter_window_us": 20000,
+  "frames_with_events": 186,
+  "total_events_raw": 7793740,
+  "total_events_filtered": 4595645,
+  "total_events_compensated_inside": 4579260,
+  "filtered_inside_fraction": 0.9964346680389804,
+  "model_counts": {
+    "identity": 18,
+    "translation": 40,
+    "affine-trajectory": 128
+  },
+  "mean_contrast_gain": 1.1118799301075268,
+  "median_contrast_gain": 1.1054525,
+  "mean_gradient_gain": 1.3984789677419354,
+  "median_gradient_gain": 1.386127,
+  "baseline_h5": "/home/astri/gmc_2026-12-27_01-15-14/outputs/final_50ms/master_filtered_50ms_raw.h5",
+  "compensated_h5": "/home/astri/gmc_2026-12-27_01-15-14/outputs/final_50ms/master_filtered_50ms_gmc.h5",
+  "baseline_h5_events": 4595645,
+  "compensated_h5_events": 4579260,
+  "runtime_seconds": 671.921912703001
+}

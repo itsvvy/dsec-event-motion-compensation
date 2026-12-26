@@ -1,0 +1,15 @@
+{
+  "input_h5": "/home/astri/gmc_2026-12-27_01-15-14/outputs/final_50ms/master_filtered_50ms_gmc.h5",
+  "output_h5": "/home/astri/gmc_2026-12-27_01-15-14/outputs/final_50ms_compact/master_filtered_50ms_gmc_compact.h5",
+  "input_events": 4579260,
+  "output_events": 4579260,
+  "event_count_preserved": true,
+  "window_us": 50000,
+  "max_displacement_px": 2.0,
+  "density_sigma": 3.0,
+  "structure_sigma": 9.0,
+  "moved_events": 3503520,
+  "moved_fraction": 0.7650843149329805,
+  "mean_displacement_px": 1.2132781559139785,
+  "p95_frame_displacement_px": 2.0
+}

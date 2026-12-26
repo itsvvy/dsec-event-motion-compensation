@@ -1,0 +1,32 @@
+{
+  "raw": {
+    "mean_colored_pixels": 33371.0376344086,
+    "event_density_per_colored_pixel": 0.7126421153343654,
+    "mean_gradient": 10478.829931115592,
+    "median_gradient_ratio_vs_raw": 1.0,
+    "mean_laplacian": 199041.78943002352,
+    "median_laplacian_ratio_vs_raw": 1.0
+  },
+  "gmc": {
+    "mean_colored_pixels": 30233.763440860213,
+    "event_density_per_colored_pixel": 0.7793206571030923,
+    "mean_gradient": 11894.784244004117,
+    "median_gradient_ratio_vs_raw": 1.1371207664238727,
+    "mean_laplacian": 233546.03486223117,
+    "median_laplacian_ratio_vs_raw": 1.1768669874157358
+  },
+  "compact": {
+    "mean_colored_pixels": 24656.779569892475,
+    "event_density_per_colored_pixel": 0.9685277885638702,
+    "mean_gradient": 9822.014134560863,
+    "median_gradient_ratio_vs_raw": 0.9277543725074029,
+    "mean_laplacian": 196766.36059307796,
+    "median_laplacian_ratio_vs_raw": 0.9794007270420078
+  },
+  "compact_vs_gmc": {
+    "colored_pixel_ratio_mean": 0.806272223519444,
+    "density_ratio_mean": 1.2456075005893394,
+    "gradient_ratio_median": 0.8193519549351728,
+    "laplacian_ratio_median": 0.8388296149803365
+  }
+}

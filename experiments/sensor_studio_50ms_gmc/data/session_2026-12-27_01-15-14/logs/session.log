@@ -1,0 +1,24 @@
+2026-12-26T17:15:14.028073+00:00 session created; synthetic=False
+2026-12-26T17:15:14.028746+00:00 starting source: imu
+2026-12-26T17:15:14.028811+00:00 IMU zarr opened; elapsed_ms=0.0
+2026-12-26T17:15:14.032127+00:00 IMU zarr initialized; elapsed_ms=3.3
+2026-12-26T17:15:14.032177+00:00 started source: imu; elapsed_ms=3.4
+2026-12-26T17:15:14.032190+00:00 starting source: dvs
+2026-12-26T17:15:14.032202+00:00 starting DVS pair: slave first
+2026-12-26T17:15:14.034251+00:00 started source: dvs; elapsed_ms=2.1
+2026-12-26T17:15:14.034312+00:00 starting source: cis
+2026-12-26T17:15:14.046557+00:00 started source: cis; elapsed_ms=12.2
+2026-12-26T17:15:14.046610+00:00 recording started
+2026-12-26T17:15:14.047502+00:00 all source recorders started; preroll_ms=500.0; sdk_ready=True
+2026-12-26T17:15:23.321239+00:00 recording stop requested
+2026-12-26T17:15:23.322085+00:00 stopping source: dvs
+2026-12-26T17:15:23.329051+00:00 stopping source: cis
+2026-12-26T17:15:23.331006+00:00 dvs_master RAW writer stopped
+2026-12-26T17:15:23.338513+00:00 stopping source: imu
+2026-12-26T17:15:23.338837+00:00 dvs_slave RAW writer stopped
+2026-12-26T17:15:23.340669+00:00 stopped source: dvs
+2026-12-26T17:15:23.351025+00:00 IMU Zarr writer stopped
+2026-12-26T17:15:23.351173+00:00 stopped source: imu
+2026-12-26T17:15:25.340196+00:00 stopped source: cis
+2026-12-26T17:15:25.366469+00:00 stop requested; previous_state=RECORDING
+2026-12-26T17:15:25.366595+00:00 finalizing with status=complete

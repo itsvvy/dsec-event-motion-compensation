@@ -8,10 +8,35 @@ This repository tests **motion compensation of the DVS event image itself**.
 It does not deblur a CIS RGB image, perform image-to-event reconstruction, or
 estimate dense optical flow with a neural network.
 
+## Sensor Studio 50 ms transfer experiment
+
+The repository now includes a separate pure-DVS transfer experiment from the
+DSEC recipe to a 320 x 320 Sensor Studio master recording:
+
+- [`experiments/sensor_studio_50ms_gmc/`](experiments/sensor_studio_50ms_gmc/).
+
+The selected 50 ms pipeline applies the preview-equivalent `mask_20hz + 3x3`
+filter, estimates a time-varying global affine trajectory, and then performs a
+bounded polarity-aware edge-normal residual compaction of at most 2 px. The
+residual stage preserves every input event, timestamp, and polarity. It reduces
+mean colored-pixel occupancy from 30,234 to 24,657 and raises event density per
+colored pixel from 0.779 to 0.969 relative to the preceding global-affine
+result.
+
+The experiment includes the original master RAW recording, hot mask, scripts,
+metrics, diagnostic images, and comparison videos:
+
+- [experiment summary](experiments/sensor_studio_50ms_gmc/README.md);
+- [optimized 50 ms report](experiments/sensor_studio_50ms_gmc/results/30_50ms_optimized/REPORT.md);
+- [original vs. optimized comparison video](experiments/sensor_studio_50ms_gmc/results/30_50ms_optimized/compare_current_vs_optimized_50ms.mp4);
+- [three-way comparison video](experiments/sensor_studio_50ms_gmc/results/30_50ms_optimized/compare_raw_gmc_compact_50ms.mp4).
+
+The DSEC benchmark and its results below remain unchanged and frozen.
+
 ## Frozen status
 
-The algorithm, parameters, dataset windows, metrics, and final figures are
-frozen at `experiment-v0.4-homography`.
+The original DSEC algorithm, parameters, dataset windows, metrics, and final
+figures are frozen at `experiment-v0.4-homography`.
 
 | model | composition | status |
 |---|---|---|
@@ -21,7 +46,8 @@ frozen at `experiment-v0.4-homography`.
 | **B3** | B + A + H hybrid | not implemented; deferred |
 
 BH does not read or blend BA. B provides initialization and fallback for both
-local models. No parameter tuning or new model work is planned in this stage.
+local models. The DSEC results are not retuned by the separate Sensor Studio
+transfer experiment.
 
 ## Implemented motion models
 
@@ -174,6 +200,7 @@ only after its synthetic and DSEC validation passes.
 | phase initialization fix | `fix/blockwise-phase-initialization` | `blockwise-v0.2.1-phase-fix` | validated |
 | local affine | `exp/local-affine` | `experiment-v0.3-local-affine` | validated; **default** |
 | local homography | `exp/homography` | `experiment-v0.4-homography` | validated; neutral/optional |
+| Sensor Studio 50 ms transfer | `exp/sensor-studio-50ms-gmc` | — | implemented; optimized candidate |
 
 All experiment branches are retained. No pushed history is rewritten or deleted.
 

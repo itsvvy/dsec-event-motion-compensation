@@ -1,0 +1,16 @@
+{
+  "frames": 186,
+  "mean_filtered_events_per_frame": 24707.7688172043,
+  "mean_colored_pixels_raw": 33371.0376344086,
+  "mean_colored_pixels_gmc": 30233.763440860213,
+  "per_frame_colored_pixel_ratio_mean": 0.9196755209055296,
+  "event_density_per_colored_pixel_raw": 0.7126421153343654,
+  "event_density_per_colored_pixel_gmc": 0.7793206571030923,
+  "per_frame_density_ratio_mean": 1.0891763028177603,
+  "mean_gradient_raw": 10478.829931115592,
+  "mean_gradient_gmc": 11894.784244004117,
+  "median_per_frame_gradient_ratio": 1.1371207664238727,
+  "mean_laplacian_raw": 199041.78943002352,
+  "mean_laplacian_gmc": 233546.03486223117,
+  "median_per_frame_laplacian_ratio": 1.1768669874157358
+}
